@@ -1,0 +1,5 @@
+# Exemple : masquer HTML et CSS pour ne garder que Python et JavaScript
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.ext linguist-language=C++
+
