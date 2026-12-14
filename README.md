@@ -5,11 +5,16 @@ sudo apt install g++ clang catch2
 
 ## Compilation
 
+```
 cmake -S . -B build-gcc   -DCMAKE_CXX_COMPILER=g++
 cmake -S . -B build-clang -DCMAKE_CXX_COMPILER=clang++
+```
 
+```
 cmake --build build-gcc --verbose (--clean-first)
 cmake --build build-clang --verbose (--clean-first)
+```
+
 
 ```
 pricing-risk/
