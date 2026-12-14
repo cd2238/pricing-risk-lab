@@ -3,7 +3,6 @@
 ## Installation (ubuntu 26.04)
 sudo apt install g++ clang catch2
 
-
 ## Compilation
 
 cmake -S . -B build-gcc   -DCMAKE_CXX_COMPILER=g++
@@ -12,8 +11,10 @@ cmake -S . -B build-clang -DCMAKE_CXX_COMPILER=clang++
 cmake --build build-gcc --verbose (--clean-first)
 cmake --build build-clang --verbose (--clean-first)
 
+```
 pricing-risk/
   CMakeLists.txt        # une seule bibliothèque
   include/pricing-risk/ # en-têtes : curve.hpp, ...
   src/                  # implémentations
   tests/                # tests Catch2
+```
