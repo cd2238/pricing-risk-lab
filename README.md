@@ -1,16 +1,19 @@
 # pricing-risk-lab
 
-## Installation (ubuntu 26.04)
+### Installation (ubuntu 26.04)
+``
 sudo apt install g++ clang catch2
-
-## Compilation
-
 ```
+
+
+### Compilation
+
+```bash
 cmake -S . -B build-gcc   -DCMAKE_CXX_COMPILER=g++
 cmake -S . -B build-clang -DCMAKE_CXX_COMPILER=clang++
 ```
 
-```
+```bash
 cmake --build build-gcc --verbose (--clean-first)
 cmake --build build-clang --verbose (--clean-first)
 ```
