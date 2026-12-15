@@ -4,7 +4,15 @@
 ```
 sudo apt install g++ clang catch2
 ```
+### Arborescence du projet
 
+```
+pricing-risk/
+  CMakeLists.txt        # une seule bibliothèque
+  include/              # en-têtes : curve.hpp, ...
+  src/                  # implémentations
+  tests/                # tests Catch2
+```
 
 ### Compilation
 
@@ -19,10 +27,4 @@ cmake --build build-clang --verbose (--clean-first)
 ```
 
 
-```
-pricing-risk/
-  CMakeLists.txt        # une seule bibliothèque
-  include/pricing-risk/ # en-têtes : curve.hpp, ...
-  src/                  # implémentations
-  tests/                # tests Catch2
-```
+

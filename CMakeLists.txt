@@ -8,7 +8,7 @@ find_package(Catch2 3 REQUIRED)
 
 
 # library
-add_library(core-pricing-risk src/curve.cpp)
+add_library(core-pricing-risk src/curve.cpp src/vector.cpp)
 target_include_directories(core-pricing-risk PUBLIC include)
 target_compile_options(core-pricing-risk PRIVATE -Wall -Wextra -Wpedantic)
 
