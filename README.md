@@ -1,7 +1,7 @@
 # pricing-risk-lab
 
 ### Installation (ubuntu 26.04)
-``
+```
 sudo apt install g++ clang catch2
 ```
 

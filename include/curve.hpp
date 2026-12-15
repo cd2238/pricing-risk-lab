@@ -1,26 +1,19 @@
-// curve.cpp
-
-#include <cmath>
-#include <vector>
-#include <stdexcept>
+#pragma once
 
 enum class Compounding { Continuous, Annual, SemiAnnual };
 
-
-class Curve {// interface : classe abstraite (a une méthode vituelle pure), qui n'a pas de données 
+class Curve {
 public:
-    virtual ~Curve() = default;                 // destructeur virtuel
-    virtual double discount(double t) const = 0;  // = 0 : méthode virtuelle pure
-private:
+    virtual ~Curve() = default;
+    virtual double discount(double t) const = 0;
 };
 
-class FlatCurve : public Curve {  //héritage
+class FlatCurve : public Curve {
 public:
-    explicit FlatCurve(double rate, Compounding c = Compounding::Continuous) : rate_(toContinuous(rate, c)) {}
-    double discount(double t) const {};
+    explicit FlatCurve(double rate, Compounding c = Compounding::Continuous);
+    double discount(double t) const override;
+
 private:
-    static double toContinuous(double rate, Compounding comp) {};
-    double rate_;
+    static double toContinuous(double rate, Compounding c);
+    double rate_;  // taux continu
 };
-
-
