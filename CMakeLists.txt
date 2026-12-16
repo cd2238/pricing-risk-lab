@@ -13,7 +13,7 @@ target_include_directories(core-pricing-risk PUBLIC include)
 target_compile_options(core-pricing-risk PRIVATE -Wall -Wextra -Wpedantic)
 
 # test
-add_executable(tests tests/test_curve.cpp)
+add_executable(tests tests/test_curve.cpp tests/test_vector.cpp)
 target_link_libraries(tests PRIVATE core-pricing-risk Catch2::Catch2WithMain)
 
 # execute tests
